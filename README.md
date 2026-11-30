@@ -24,6 +24,6 @@
 ---
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,androidstudio,bash,cpp,cs,c,cloudflare,docker,firebase,git,github,sqlite,tensorflow,vim,vscode,pytorch,postgres,npm,linux,kali,dart,flutter,arduino,matlab,obsidian,py,pycharm,solidity&perline=7" />
+    <img src="https://skillicons.dev/icons?i=html,css,androidstudio,bash,cpp,cs,c,cloudflare,docker,firebase,git,github,sqlite,tensorflow,vim,vscode,pytorch,postgres,npm,linux,kali,dart,flutter,arduino,matlab,obsidian,py,pycharm,solidity,supabase&perline=7" />
   </a>
 </p>
